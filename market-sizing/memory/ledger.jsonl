@@ -1,0 +1,16 @@
+{"seg_id": "A-015", "unit": "Z1", "facet": "scope", "strength": "strong", "axis_version": "v0.1.0", "move": "M01", "move_version": "v0.1.0", "note": "给的是「这个对象由什么构成」，即市场界定里的问题空间", "projected_at": "2026-11-14"}
+{"seg_id": "B-026", "unit": "Z1", "facet": "boundary", "strength": "strong", "axis_version": "v0.1.0", "move": "M10", "move_version": "v0.1.0", "note": "欧洲饱和不作长期目标市场，是最明确的地理边界排除", "projected_at": "2026-11-14"}
+{"seg_id": "A-004", "unit": "Z1", "facet": "constraint", "strength": "weak", "axis_version": "v0.1.0", "move": "M03", "move_version": "v0.1.0", "note": "中方仅承担销售渠道，构成技术可得性约束", "projected_at": "2026-11-14"}
+{"seg_id": "A-013", "unit": "Z2", "facet": "tam", "strength": "strong", "axis_version": "v0.1.0", "move": "M02", "move_version": "v0.1.0", "note": "全球约 3 万亿美元，原文唯一的全球级体量", "projected_at": "2026-11-14"}
+{"seg_id": "B-030", "unit": "Z2", "facet": "tam", "strength": "strong", "axis_version": "v0.1.0", "move": "M02", "move_version": "v0.1.0", "note": "美国约 4000 亿美元；同段另给巴西 1 亿，属 SAM 量级，两档混写", "projected_at": "2026-11-14"}
+{"seg_id": "A-022", "unit": "Z2", "facet": "unit", "strength": "strong", "axis_version": "v0.1.0", "move": "M02", "move_version": "v0.1.0", "note": "年销 49560.9（百万美元）+ 12204 个产品 + 1.02 年持有期，收入与数量口径都在", "projected_at": "2026-11-14"}
+{"seg_id": "B-028", "unit": "Z4", "facet": "cagr", "strength": "strong", "axis_version": "v0.1.0", "move": "M02", "move_version": "v0.1.0", "note": "亚洲 2017 年发行量+15%，可当增速锚", "projected_at": "2026-11-14"}
+{"seg_id": "B-027", "unit": "Z4", "facet": "driver", "strength": "strong", "axis_version": "v0.1.0", "move": "M02", "move_version": "v0.1.0", "note": "亚太私人财富首超北美，是需求侧驱动因子", "projected_at": "2026-11-14"}
+{"seg_id": "D-012", "unit": "Z1", "facet": "boundary", "strength": "strong", "axis_version": "v0.1.0", "move": "M02", "move_version": "v0.1.0", "note": "亚洲流量以新加坡与香港最强，其次阿联酋与台湾，是最明确的地域排序", "projected_at": "2026-11-14"}
+{"seg_id": "D-037", "unit": "Z1", "facet": "boundary", "strength": "strong", "axis_version": "v0.1.0", "move": "M11", "move_version": "v0.1.0", "note": "下一批目标市场点名西班牙、法国、瑞士与东欧，扩边界方向明确", "projected_at": "2026-11-14"}
+{"seg_id": "E-019", "unit": "Z1", "facet": "constraint", "strength": "strong", "axis_version": "v0.1.0", "move": "M10", "move_version": "v0.1.0", "note": "台湾金管会放宽证券商高资产业务资格，是准入约束的松动", "projected_at": "2026-11-14"}
+{"seg_id": "E-001", "unit": "Z2", "facet": "tam", "strength": "strong", "axis_version": "v0.1.0", "move": "M02", "move_version": "v0.1.0", "note": "台湾一季度发行 21,400 支，是单一市场可量化的体量锚", "projected_at": "2026-11-14"}
+{"seg_id": "D-004", "unit": "Z4", "facet": "cagr", "strength": "strong", "axis_version": "v0.1.0", "move": "M02", "move_version": "v0.1.0", "note": "平台成交同比翻倍以上，是增速的唯一量化表述", "projected_at": "2026-11-14"}
+{"seg_id": "D-002", "unit": "Z4", "facet": "driver", "strength": "strong", "axis_version": "v0.1.0", "move": "M02", "move_version": "v0.1.0", "note": "股票挂钩产品爆发被指为增长主因", "projected_at": "2026-11-14"}
+{"seg_id": "D-038", "unit": "Z4", "facet": "driver", "strength": "strong", "axis_version": "v0.1.0", "move": "M11", "move_version": "v0.1.0", "note": "波动率高企是收益型产品需求的前提，属宏观驱动因子", "projected_at": "2026-11-14"}
+{"seg_id": "E-002", "unit": "Z4", "facet": "cagr", "strength": "weak", "axis_version": "v0.1.0", "move": "M02", "move_version": "v0.1.0", "note": "环比回落 18.5%，增速方向与同比相反", "projected_at": "2026-11-14"}

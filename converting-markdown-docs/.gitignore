@@ -1,0 +1,13 @@
+# mermaid-filter drops this stderr sink in the working directory on every run
+mermaid-filter.err
+
+# Conversion output
+*.pdf
+*.docx
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

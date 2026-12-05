@@ -1,0 +1,18 @@
+{"seg_id": "A-014", "unit": "S1", "facet": "chosen", "strength": "strong", "axis_version": "v0.1.0", "move": "M03", "move_version": "v0.1.0", "note": "以净值与机构类型为切分维度，并明确排除普通投资人", "projected_at": "2026-11-14"}
+{"seg_id": "B-020", "unit": "S1", "facet": "chosen", "strength": "strong", "axis_version": "v0.1.0", "move": "M03", "move_version": "v0.1.0", "note": "超高净值经私行 vs 普通大众，同一维度的两侧", "projected_at": "2026-11-14"}
+{"seg_id": "B-012", "unit": "S2", "facet": "boundary", "strength": "weak", "axis_version": "v0.1.0", "move": "M09", "move_version": "v0.1.0", "note": "只点出一块（亚洲高净值），未给互斥边界与段数", "projected_at": "2026-11-14"}
+{"seg_id": "A-001", "unit": "S3", "facet": "firmo", "strength": "strong", "axis_version": "v0.1.0", "move": "M01", "move_version": "v0.1.0", "note": "家办 + 高净值，是被服务客群的企业/机构属性", "projected_at": "2026-11-14"}
+{"seg_id": "B-014", "unit": "S4", "facet": "pain", "strength": "strong", "axis_version": "v0.1.0", "move": "M09", "move_version": "v0.1.0", "note": "购买需金融知识基础，是该段的完成障碍", "projected_at": "2026-11-14"}
+{"seg_id": "B-015", "unit": "S4", "facet": "pain", "strength": "strong", "axis_version": "v0.1.0", "move": "M09", "move_version": "v0.1.0", "note": "投教成本高，是同一障碍的成本化表述", "projected_at": "2026-11-14"}
+{"seg_id": "A-005", "unit": "S4", "facet": "pain", "strength": "weak", "axis_version": "v0.1.0", "move": "M03", "move_version": "v0.1.0", "note": "有资本难投资、有投资难流动，市场级痛点，未落到具体分段", "projected_at": "2026-11-14"}
+{"seg_id": "A-021", "unit": "S5", "facet": "fit", "strength": "weak", "axis_version": "v0.1.0", "move": "M04", "move_version": "v0.1.0", "note": "到期前可买卖，对需要流动性的那一段是契合点", "projected_at": "2026-11-14"}
+{"seg_id": "B-021", "unit": "S5", "facet": "fit", "strength": "strong", "axis_version": "v0.1.0", "move": "M11", "move_version": "v0.1.0", "note": "像交易股票一样简单，是对自助型段位的价值主张", "projected_at": "2026-11-14"}
+{"seg_id": "A-012", "unit": "S5", "facet": "fit", "strength": "weak", "axis_version": "v0.1.0", "move": "M04", "move_version": "v0.1.0", "note": "上传组合即得双向报价，契合自建组合型客户", "projected_at": "2026-11-14"}
+{"seg_id": "A-003", "unit": "S5", "facet": "substitute", "strength": "strong", "axis_version": "v0.1.0", "move": "M03", "move_version": "v0.1.0", "note": "发行商靠中间人售卖收高额佣金，是各段现用的替代方案", "projected_at": "2026-11-14"}
+{"seg_id": "D-008", "unit": "S1", "facet": "behavior", "strength": "strong", "axis_version": "v0.1.0", "move": "M09", "move_version": "v0.1.0", "note": "保证金交易客户是汇率挂钩产品的主要使用者，按使用行为切分", "projected_at": "2026-11-14"}
+{"seg_id": "F-003", "unit": "S3", "facet": "firmo", "strength": "strong", "axis_version": "v0.1.0", "move": "M09", "move_version": "v0.1.0", "note": "目标客群为家办、超高净值与外部资管，机构属性明确", "projected_at": "2026-11-14"}
+{"seg_id": "F-011", "unit": "S3", "facet": "firmo", "strength": "strong", "axis_version": "v0.1.0", "move": "M09", "move_version": "v0.1.0", "note": "客户地域跨瑞士、拉美、中东三区", "projected_at": "2026-11-14"}
+{"seg_id": "D-009", "unit": "S4", "facet": "jtbd", "strength": "strong", "axis_version": "v0.1.0", "move": "M09", "move_version": "v0.1.0", "note": "累购产品服务于希望在特定标的建仓的投资者，是客户任务陈述", "projected_at": "2026-11-14"}
+{"seg_id": "D-010", "unit": "S4", "facet": "jtbd", "strength": "strong", "axis_version": "v0.1.0", "move": "M09", "move_version": "v0.1.0", "note": "固定票息结构服务于追求更高收益的投资者", "projected_at": "2026-11-14"}
+{"seg_id": "E-020", "unit": "S1", "facet": "chosen", "strength": "weak", "axis_version": "v0.1.0", "move": "M05", "move_version": "v0.1.0", "note": "保险包装的结构化票据改变客群边界，但未给互斥判据", "projected_at": "2026-11-14"}
+{"seg_id": "I-027", "unit": "S5", "facet": "substitute", "strength": "weak", "axis_version": "v0.1.0", "move": "M01", "move_version": "v0.1.0", "note": "以客户为中心与以产品为中心并存，说明替代方案多为产品导向工具", "projected_at": "2026-11-14"}

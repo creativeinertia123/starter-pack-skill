@@ -1,0 +1,58 @@
+# 单元集 —— 唯一的"当前版本"
+# 只由人（或 L3 授权）修改；scripts/evolve.py 只读不写。
+# 字段定义见 references/unit-signature.md
+
+version: v1.0.0
+status: unvalidated
+
+seed:
+  source: C:/work/gt/OptionApp/min_fractionable_unit/ori_framework_for_mapping/README.md
+  imported: 2026-11-13
+  note: 本版单元集来自 OptionApp 单产品归纳，尚未经过跨产品验证。四单元全部幸存才能算"行业单元"。
+
+policy:
+  # 计数单位一律是"独立产品"（按 group 去重），见 references/unit-signature.md 第三节
+  min_independent_products: 3
+  # 观测匹配到单元的最低签名重叠
+  match_signature: 0.45
+  # merge：签名重叠阈值
+  merge_signature_overlap: 0.75
+  # merge：两单元匹配到的产品集重叠阈值
+  merge_product_overlap: 0.60
+  # split：同单元内两组 output 的重叠上限
+  split_output_overlap: 0.50
+  # demote：覆盖率上限
+  demote_coverage: 0.20
+
+units:
+  - id: U1
+    name: 询价：下单
+    question: 用户想交易什么，以什么条件交易，选择哪个报价？
+    input_object: 交易意图（标的、方向、期限、名义本金、结构）
+    output_object: 订单、双向报价、RFQ、成交确认意图
+    downstream: [U3]
+    evidence: C:/work/gt/OptionApp/min_fractionable_unit/ori_framework_for_mapping/README.md 三
+
+  - id: U2
+    name: 盯市：行情和资讯
+    question: 市场现在怎样，有哪些信息影响判断？
+    input_object: 观察需求（订阅标的或信息类别）
+    output_object: 价格、涨跌幅、波动率、新闻与知识内容
+    downstream: [U1, U4]
+    evidence: C:/work/gt/OptionApp/min_fractionable_unit/ori_framework_for_mapping/README.md 四
+
+  - id: U3
+    name: 执行：成交记录
+    question: 成交后留下了什么事实，当前持有什么，后续如何处理？
+    input_object: 已确认的成交
+    output_object: 成交记录、持仓状态、行权或放弃动作
+    downstream: [U4]
+    evidence: C:/work/gt/OptionApp/min_fractionable_unit/ori_framework_for_mapping/README.md 五
+
+  - id: U4
+    name: 导航信息：首页登录和个人信息
+    question: 谁在使用系统，以什么身份进入，去哪里，总览是什么？
+    input_object: 登录凭证与身份声明
+    output_object: 用户与机构上下文、模式入口、页面导航、业务总览
+    downstream: [U1, U2, U3]
+    evidence: C:/work/gt/OptionApp/min_fractionable_unit/ori_framework_for_mapping/README.md 六

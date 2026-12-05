@@ -1,0 +1,106 @@
+# market-segments 轴 —— 先把市场切成几块，再谈画像
+# 只由人改；scripts/axis_engine.py 只读不写。
+# 判据见 references/segment-unit-signature.md
+
+axis: market-segments
+version: v0.1.0
+status: unvalidated
+
+seed:
+  upstream: pm-market-research
+  upstream_skill: market-segments
+  upstream_version: "2.3.0"
+  upstream_author: Pawel Huryn (Product Compass)
+  upstream_license: MIT
+  upstream_path: C:/work/pm-skills-src/pm-market-research
+  imported: 2026-11-14
+  method: distill
+  note: >
+    上游给的是「每段要写哪 7 块」的清单，不是分段方法本身。故 7 块拆成 S3/S4/S5 三个单元的 facet。
+    与 gtm-layer 的 G01（客户剖面）边界：G01 产出「一个最该买的人的画像」，本轴产出「3–5 个互斥分段及其边界」。
+    画像是分段的下一步，不是同一件事；两轴都保留，靠 parent SKILL.md 的路由表区分调用时机。
+
+paths:
+  segments: ../detail-research/memory/segments.jsonl
+  mappings: ../detail-research/memory/mapping.jsonl
+  ledger: memory/ledger.jsonl
+
+record:
+  unit: unit
+  version: axis_version
+
+policy:
+  min_independent_sources: 3
+  min_projection_strength: strong
+  merge_signature_overlap: 0.75
+  merge_segment_overlap: 0.60
+  split_facet_overlap: 0.50
+  demote_coverage: 0.10
+
+units:
+  - id: S1
+    name: 分段维度
+    question: 按什么维度切，为什么是这个维度而不是别的？
+    input_object: 全量可服务客群
+    output_object: 选定的切分维度与被排除的维度及理由
+    downstream: [S2]
+    source_framework: market-segments
+    facets:
+      - {id: behavior, name: 行为维, hint: 使用频率、决策方式、采纳速度}
+      - {id: demographic, name: 人口维, hint: 个人客群的年龄/职业/资产}
+      - {id: firmographic, name: 企业维, hint: 机构类型/规模/地域}
+      - {id: needs, name: 需求维, hint: 按要解决的问题切}
+      - {id: chosen, name: 最终选定, hint: 用哪个维、为什么}
+    status: draft
+
+  - id: S2
+    name: 分段清单
+    question: 切成哪几块，边界互斥吗？
+    input_object: 选定维度
+    output_object: 3–5 个互斥分段及其边界与体量
+    downstream: [S3, S4, S5]
+    source_framework: market-segments
+    facets:
+      - {id: count, name: 段数, hint: 3–5 块，少则不可分，多则不可管}
+      - {id: boundary, name: 互斥边界, hint: 一个人只能落在一块的判据}
+      - {id: size, name: 每块体量, hint: 占全市场比例或绝对数}
+    status: draft
+
+  - id: S3
+    name: 分段画像
+    question: 每一块里的人长什么样？
+    input_object: 分段清单
+    output_object: 逐段的人口/企业属性画像
+    downstream: [S4]
+    source_framework: market-segments
+    facets:
+      - {id: demo, name: 人口属性, hint: 个人}
+      - {id: firmo, name: 企业属性, hint: 机构类型、规模、地域}
+      - {id: decision_maker, name: 决策人, hint: B2B 时谁签字}
+    status: draft
+
+  - id: S4
+    name: 分段任务与痛点
+    question: 每一块想完成什么，卡在哪？
+    input_object: 分段画像
+    output_object: 逐段 JTBD、痛点与期望收益
+    downstream: [S5]
+    source_framework: market-segments
+    facets:
+      - {id: jtbd, name: 要完成的任务, hint: 功能性/情感性/社会性}
+      - {id: pain, name: 阻碍, hint: 完成任务的障碍与代价}
+      - {id: gain, name: 期望收益, hint: 什么算解决了}
+    status: draft
+
+  - id: S5
+    name: 分段产品契合
+    question: 我们的东西贴哪一块，那一块现在用什么替代？
+    input_object: 分段任务与痛点
+    output_object: 逐段契合度、采纳阻碍与现用替代方案
+    downstream: []
+    source_framework: market-segments
+    facets:
+      - {id: fit, name: 契合度, hint: 该段需求与本产品能力的对齐}
+      - {id: barrier, name: 采纳阻碍, hint: 为什么会不买}
+      - {id: substitute, name: 现用替代, hint: 现在用什么凑合}
+    status: draft

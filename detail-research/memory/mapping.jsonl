@@ -1,0 +1,286 @@
+{"seg_id": "A-001", "move": "M01", "move_version": "v0.1.0", "confidence": "high", "note": "给出平台本体定义", "mapped_at": "2026-11-14"}
+{"seg_id": "A-002", "move": "M01", "move_version": "v0.1.0", "secondary": "M12", "confidence": "high", "note": "身份声明，无第三方核实", "mapped_at": "2026-11-14"}
+{"seg_id": "A-003", "move": "M03", "move_version": "v0.1.0", "confidence": "high", "note": "现行售卖方式的费用痛点", "mapped_at": "2026-11-14"}
+{"seg_id": "A-004", "move": "M03", "move_version": "v0.1.0", "confidence": "high", "note": "中国供给侧技术空心化", "mapped_at": "2026-11-14"}
+{"seg_id": "A-005", "move": "M03", "move_version": "v0.1.0", "confidence": "high", "note": "中国需求侧流动性痛点", "mapped_at": "2026-11-14"}
+{"seg_id": "A-006", "move": "M11", "move_version": "v0.1.0", "secondary": "M03", "confidence": "high", "note": "作者规范性主张", "mapped_at": "2026-11-14"}
+{"seg_id": "A-007", "move": "M12", "move_version": "v0.1.0", "confidence": "high", "note": "第三方行业奖项", "mapped_at": "2026-11-14"}
+{"seg_id": "A-008", "move": "M02", "move_version": "v0.1.0", "confidence": "high", "note": "产品数量", "mapped_at": "2026-11-14"}
+{"seg_id": "A-009", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "竞争者稀缺性断言，与 C 篇冲突", "mapped_at": "2026-11-14"}
+{"seg_id": "A-010", "move": "M12", "move_version": "v0.1.0", "confidence": "high", "note": "融资事实", "mapped_at": "2026-11-14"}
+{"seg_id": "A-011", "move": "M12", "move_version": "v0.1.0", "confidence": "high", "note": "融资预期与估值", "mapped_at": "2026-11-14"}
+{"seg_id": "A-012", "move": "M04", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "high", "note": "上传组合→收双向买卖价，正是询价单元的对象流转", "mapped_at": "2026-11-14"}
+{"seg_id": "A-013", "move": "M02", "move_version": "v0.1.0", "confidence": "high", "note": "市场规模", "mapped_at": "2026-11-14"}
+{"seg_id": "A-014", "move": "M03", "move_version": "v0.1.0", "unit": "U4", "unit_version": "v1.0.0", "confidence": "low", "note": "门槛即准入，涉及身份与准入上下文", "mapped_at": "2026-11-14"}
+{"seg_id": "A-015", "move": "M01", "move_version": "v0.1.0", "confidence": "high", "note": "本体拆解", "mapped_at": "2026-11-14"}
+{"seg_id": "A-016", "move": "M05", "move_version": "v0.1.0", "secondary": "M01", "confidence": "high", "note": "构成比例即条款参数", "mapped_at": "2026-11-14"}
+{"seg_id": "A-017", "move": "M01", "move_version": "v0.1.0", "confidence": "high", "note": "回报决定机制的本体说明", "mapped_at": "2026-11-14"}
+{"seg_id": "A-018", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "硬保护参数", "mapped_at": "2026-11-14"}
+{"seg_id": "A-019", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "软保护参数，两档阈值不一致", "mapped_at": "2026-11-14"}
+{"seg_id": "A-020", "move": "M05", "move_version": "v0.1.0", "secondary": "M03", "confidence": "high", "note": "缺陷清单写在条款章内", "mapped_at": "2026-11-14"}
+{"seg_id": "A-021", "move": "M04", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "low", "note": "到期前买卖属二级市场处置能力", "mapped_at": "2026-11-14"}
+{"seg_id": "A-022", "move": "M02", "move_version": "v0.1.0", "confidence": "high", "note": "行业统计", "mapped_at": "2026-11-14"}
+{"seg_id": "A-023", "move": "M02", "move_version": "v0.1.0", "confidence": "high", "note": "行业分布", "mapped_at": "2026-11-14"}
+{"seg_id": "A-024", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "产品定位与代价", "mapped_at": "2026-11-14"}
+{"seg_id": "A-025", "move": "M05", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "low", "note": "参与率与收益上限即报价条款", "mapped_at": "2026-11-14"}
+{"seg_id": "A-026", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "硬保护触发", "mapped_at": "2026-11-14"}
+{"seg_id": "A-027", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "破保护后果", "mapped_at": "2026-11-14"}
+{"seg_id": "A-028", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "产品定位", "mapped_at": "2026-11-14"}
+{"seg_id": "A-029", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "本金保护条件", "mapped_at": "2026-11-14"}
+{"seg_id": "A-030", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "软保护算例", "mapped_at": "2026-11-14"}
+{"seg_id": "A-031", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "可选特征与代价", "mapped_at": "2026-11-14"}
+{"seg_id": "A-032", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "或有息票机制", "mapped_at": "2026-11-14"}
+{"seg_id": "A-033", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "worst-of 底层组合", "mapped_at": "2026-11-14"}
+{"seg_id": "B-001", "move": "M04", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "high", "note": "竞标机制产出竞争性条款，属询价产出", "mapped_at": "2026-11-14"}
+{"seg_id": "B-002", "move": "M04", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "medium", "note": "风险偏好订制属交易意图的一部分", "mapped_at": "2026-11-14"}
+{"seg_id": "B-003", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "自动化降费", "mapped_at": "2026-11-14"}
+{"seg_id": "B-004", "move": "M06", "move_version": "v0.1.0", "confidence": "high", "note": "收费模型", "mapped_at": "2026-11-14"}
+{"seg_id": "B-005", "move": "M06", "move_version": "v0.1.0", "secondary": "M02", "confidence": "high", "note": "价差收益，宣传口径", "mapped_at": "2026-11-14"}
+{"seg_id": "B-006", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "无内容的技术宣传", "mapped_at": "2026-11-14"}
+{"seg_id": "B-007", "move": "M04", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "high", "note": "组合→报价，含时延 SLA", "mapped_at": "2026-11-14"}
+{"seg_id": "B-008", "move": "M08", "move_version": "v0.1.0", "confidence": "high", "note": "发行商获取策略", "mapped_at": "2026-11-14"}
+{"seg_id": "B-009", "move": "M08", "move_version": "v0.1.0", "confidence": "high", "note": "供给侧是流动性前提", "mapped_at": "2026-11-14"}
+{"seg_id": "B-010", "move": "M06", "move_version": "v0.1.0", "confidence": "high", "note": "现行费率", "mapped_at": "2026-11-14"}
+{"seg_id": "B-011", "move": "M06", "move_version": "v0.1.0", "confidence": "high", "note": "建议费率", "mapped_at": "2026-11-14"}
+{"seg_id": "B-012", "move": "M09", "move_version": "v0.1.0", "confidence": "high", "note": "客户分层", "mapped_at": "2026-11-14"}
+{"seg_id": "B-013", "move": "M04", "move_version": "v0.1.0", "secondary": "M09", "unit": "U1", "unit_version": "v1.0.0", "confidence": "high", "note": "自建组合触发报价，需求侧体验即询价流程", "mapped_at": "2026-11-14"}
+{"seg_id": "B-014", "move": "M09", "move_version": "v0.1.0", "confidence": "high", "note": "准入门槛", "mapped_at": "2026-11-14"}
+{"seg_id": "B-015", "move": "M09", "move_version": "v0.1.0", "confidence": "high", "note": "投教成本", "mapped_at": "2026-11-14"}
+{"seg_id": "B-016", "move": "M10", "move_version": "v0.1.0", "confidence": "high", "note": "属地合规要求", "mapped_at": "2026-11-14"}
+{"seg_id": "B-017", "move": "M03", "move_version": "v0.1.0", "confidence": "high", "note": "传统分销成本痛点", "mapped_at": "2026-11-14"}
+{"seg_id": "B-018", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "去中介", "mapped_at": "2026-11-14"}
+{"seg_id": "B-019", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "多发行商分散风险", "mapped_at": "2026-11-14"}
+{"seg_id": "B-020", "move": "M03", "move_version": "v0.1.0", "secondary": "M09", "confidence": "high", "note": "信息不透明+准入门槛", "mapped_at": "2026-11-14"}
+{"seg_id": "B-021", "move": "M11", "move_version": "v0.1.0", "confidence": "high", "note": "作者意图解读", "mapped_at": "2026-11-14"}
+{"seg_id": "B-022", "move": "M04", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "medium", "note": "即时流动性即持仓处置", "mapped_at": "2026-11-14"}
+{"seg_id": "B-023", "move": "M04", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "medium", "note": "跨平台持仓流动性信息", "mapped_at": "2026-11-14"}
+{"seg_id": "B-024", "move": "M04", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "low", "note": "模拟报告基于持仓", "mapped_at": "2026-11-14"}
+{"seg_id": "B-025", "move": "M11", "move_version": "v0.1.0", "confidence": "high", "note": "路线图", "mapped_at": "2026-11-14"}
+{"seg_id": "B-026", "move": "M10", "move_version": "v0.1.0", "confidence": "high", "note": "地域取舍结论", "mapped_at": "2026-11-14"}
+{"seg_id": "B-027", "move": "M02", "move_version": "v0.1.0", "confidence": "high", "note": "财富总量统计", "mapped_at": "2026-11-14"}
+{"seg_id": "B-028", "move": "M02", "move_version": "v0.1.0", "confidence": "high", "note": "发行量增速", "mapped_at": "2026-11-14"}
+{"seg_id": "B-029", "move": "M08", "move_version": "v0.1.0", "confidence": "high", "note": "合作方与渠道", "mapped_at": "2026-11-14"}
+{"seg_id": "B-030", "move": "M02", "move_version": "v0.1.0", "confidence": "high", "note": "市场体量对比", "mapped_at": "2026-11-14"}
+{"seg_id": "B-031", "move": "M10", "move_version": "v0.1.0", "confidence": "high", "note": "宗教法约束", "mapped_at": "2026-11-14"}
+{"seg_id": "B-032", "move": "M10", "move_version": "v0.1.0", "secondary": "M05", "confidence": "high", "note": "合规改写方案", "mapped_at": "2026-11-14"}
+{"seg_id": "C-001", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "首位竞品画像", "mapped_at": "2026-11-14"}
+{"seg_id": "C-002", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "竞品技术形态", "mapped_at": "2026-11-14"}
+{"seg_id": "C-003", "move": "M02", "move_version": "v0.1.0", "confidence": "high", "note": "竞品收入数据", "mapped_at": "2026-11-14"}
+{"seg_id": "C-004", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "竞品份额", "mapped_at": "2026-11-14"}
+{"seg_id": "C-005", "move": "M07", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "medium", "note": "交互式竞价即询价单元", "mapped_at": "2026-11-14"}
+{"seg_id": "C-006", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "成熟度判断", "mapped_at": "2026-11-14"}
+{"seg_id": "C-007", "move": "M07", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "high", "note": "五项后交易能力，正对执行单元", "mapped_at": "2026-11-14"}
+{"seg_id": "C-008", "move": "M07", "move_version": "v0.1.0", "secondary": "M08", "confidence": "high", "note": "报价直连经销点", "mapped_at": "2026-11-14"}
+{"seg_id": "C-009", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "新玩家入场", "mapped_at": "2026-11-14"}
+{"seg_id": "C-010", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "开放 API", "mapped_at": "2026-11-14"}
+{"seg_id": "C-011", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "另一多发行商平台", "mapped_at": "2026-11-14"}
+{"seg_id": "C-012", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "同业联盟", "mapped_at": "2026-11-14"}
+{"seg_id": "C-013", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "基础设施玩家", "mapped_at": "2026-11-14"}
+{"seg_id": "C-014", "move": "M11", "move_version": "v0.1.0", "secondary": "M07", "confidence": "high", "note": "唯一实测对比", "mapped_at": "2026-11-14"}
+{"seg_id": "C-015", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "区域冠军", "mapped_at": "2026-11-14"}
+{"seg_id": "C-016", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "美国双寡头", "mapped_at": "2026-11-14"}
+{"seg_id": "C-017", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "渠道模式差异", "mapped_at": "2026-11-14"}
+{"seg_id": "C-018", "move": "M02", "move_version": "v0.1.0", "confidence": "high", "note": "增长数据", "mapped_at": "2026-11-14"}
+{"seg_id": "C-019", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "欧洲平台", "mapped_at": "2026-11-14"}
+{"seg_id": "C-020", "move": "M03", "move_version": "v0.1.0", "confidence": "high", "note": "中国四项障碍", "mapped_at": "2026-11-14"}
+{"seg_id": "C-021", "move": "M11", "move_version": "v0.1.0", "confidence": "high", "note": "总结性判断", "mapped_at": "2026-11-14"}
+{"seg_id": "C-022", "move": "M11", "move_version": "v0.1.0", "confidence": "high", "note": "预测", "mapped_at": "2026-11-14"}
+{"seg_id": "D-001", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "媒体转述，口径为平台流量而非收入", "mapped_at": "2026-11-14"}
+{"seg_id": "D-002", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "受访者判断，无第三方增速数据支撑", "mapped_at": "2026-11-14"}
+{"seg_id": "D-003", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "厂商自有数据，未披露统计口径", "mapped_at": "2026-11-14"}
+{"seg_id": "D-004", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "无基年绝对值，只能算倍数", "mapped_at": "2026-11-14"}
+{"seg_id": "D-005", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "最高值单月，未给全年累计", "mapped_at": "2026-11-14"}
+{"seg_id": "D-006", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "峰值口径，非日均；这是全篇唯一可量化的吞吐指标", "mapped_at": "2026-11-14"}
+{"seg_id": "D-007", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "说明平台不再是单一票据通道", "mapped_at": "2026-11-14"}
+{"seg_id": "D-008", "move": "M09", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "客群与产品类型绑定，可用于分段", "mapped_at": "2026-11-14"}
+{"seg_id": "D-009", "move": "M09", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "客户任务陈述，全批语料中极少见", "mapped_at": "2026-11-14"}
+{"seg_id": "D-010", "move": "M09", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "同上，属客户动机陈述", "mapped_at": "2026-11-14"}
+{"seg_id": "D-011", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "未给各标的成交占比", "mapped_at": "2026-11-14"}
+{"seg_id": "D-012", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "地域排序，无份额", "mapped_at": "2026-11-14"}
+{"seg_id": "D-013", "move": "M11", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "增速无数字，只有方向", "mapped_at": "2026-11-14"}
+{"seg_id": "D-014", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "客户数可核，但未点名全部", "mapped_at": "2026-11-14"}
+{"seg_id": "D-015", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "扩张速度的口述值", "mapped_at": "2026-11-14"}
+{"seg_id": "D-016", "move": "M10", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "这是欧洲与亚洲差距的具体成因", "mapped_at": "2026-11-14"}
+{"seg_id": "D-017", "move": "M11", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "由厂商高管自陈，属对竞争环境的判断", "mapped_at": "2026-11-14"}
+{"seg_id": "D-018", "move": "M10", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "三项成因可逐项证伪", "mapped_at": "2026-11-14"}
+{"seg_id": "D-019", "move": "M04", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "四段式流程是全篇最明确的能力范围表述", "mapped_at": "2026-11-14"}
+{"seg_id": "D-020", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "有上线时间与业务范围，可核", "mapped_at": "2026-11-14"}
+{"seg_id": "D-021", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "计划非已交付，引用须标未完成", "mapped_at": "2026-11-14"}
+{"seg_id": "D-022", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "单一客户接两条业务线，说明复购", "mapped_at": "2026-11-14"}
+{"seg_id": "D-023", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "客户匿名的部署案例", "mapped_at": "2026-11-14"}
+{"seg_id": "D-024", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "集成方式为接 SIX Connexor", "mapped_at": "2026-11-14"}
+{"seg_id": "D-025", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "欧洲发行商接入数", "mapped_at": "2026-11-14"}
+{"seg_id": "D-026", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "客户数与发行商数同时给出", "mapped_at": "2026-11-14"}
+{"seg_id": "D-027", "move": "M07", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "竞争密度的唯一量化表述", "mapped_at": "2026-11-14"}
+{"seg_id": "D-028", "move": "M07", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "对竞品的贬抑，无点名无证据", "mapped_at": "2026-11-14"}
+{"seg_id": "D-029", "move": "M11", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "价值主张，不可证伪为产品事实", "mapped_at": "2026-11-14"}
+{"seg_id": "D-030", "move": "M04", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "角色清单具体，可与界面核对", "mapped_at": "2026-11-14"}
+{"seg_id": "D-031", "move": "M11", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "无客户侧证据，属自陈", "mapped_at": "2026-11-14"}
+{"seg_id": "D-032", "move": "M01", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "双边定位，是本产品与纯 marketplace 的结构差异", "mapped_at": "2026-11-14"}
+{"seg_id": "D-033", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "与 H 的 21 家 EQ-connect 投行不是同一统计口径", "mapped_at": "2026-11-14"}
+{"seg_id": "D-034", "move": "M05", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "无口径说明，分母未知", "mapped_at": "2026-11-14"}
+{"seg_id": "D-035", "move": "M04", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "唯一具体说明 AI 落地范围的一句", "mapped_at": "2026-11-14"}
+{"seg_id": "D-036", "move": "M11", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "预测，可被次年数据推翻", "mapped_at": "2026-11-14"}
+{"seg_id": "D-037", "move": "M11", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "地域扩张方向", "mapped_at": "2026-11-14"}
+{"seg_id": "D-038", "move": "M11", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "行业景气与波动率的因果判断", "mapped_at": "2026-11-14"}
+{"seg_id": "E-001", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "SRP 自有数据，是第三方量化来源", "mapped_at": "2026-11-14"}
+{"seg_id": "E-002", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "同比增而环比减，引用须两个方向同给", "mapped_at": "2026-11-14"}
+{"seg_id": "E-003", "move": "M05", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "单一结构高度集中", "mapped_at": "2026-11-14"}
+{"seg_id": "E-004", "move": "M05", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "标的集中度极高", "mapped_at": "2026-11-14"}
+{"seg_id": "E-005", "move": "M05", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "雪球与最差表现、敲入条款的规模", "mapped_at": "2026-11-14"}
+{"seg_id": "E-006", "move": "M05", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "第二大类资产，量级差一个数量级", "mapped_at": "2026-11-14"}
+{"seg_id": "E-007", "move": "M05", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "长尾结构规模", "mapped_at": "2026-11-14"}
+{"seg_id": "E-008", "move": "M07", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "身位判断有发行量支撑", "mapped_at": "2026-11-14"}
+{"seg_id": "E-009", "move": "M07", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "份额与玩家数同时给出", "mapped_at": "2026-11-14"}
+{"seg_id": "E-010", "move": "M07", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "第二名的绝对量", "mapped_at": "2026-11-14"}
+{"seg_id": "E-011", "move": "M07", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "份额变化，可用于判断进攻方", "mapped_at": "2026-11-14"}
+{"seg_id": "E-012", "move": "M07", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "第一梯队尾部", "mapped_at": "2026-11-14"}
+{"seg_id": "E-013", "move": "M07", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "前六名合计已近九成", "mapped_at": "2026-11-14"}
+{"seg_id": "E-014", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "本批语料中唯一有第三方报道的 FinIQ 落地", "mapped_at": "2026-11-14"}
+{"seg_id": "E-015", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "接入规模小于 FinIQ 自有口径的 21 家", "mapped_at": "2026-11-14"}
+{"seg_id": "E-016", "move": "M04", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "条款单自动生成是已交付能力", "mapped_at": "2026-11-14"}
+{"seg_id": "E-017", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "未完成，引用须标计划", "mapped_at": "2026-11-14"}
+{"seg_id": "E-018", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "通道从客户经理走向直连终端", "mapped_at": "2026-11-14"}
+{"seg_id": "E-019", "move": "M10", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "监管松动是发行量增长的制度条件", "mapped_at": "2026-11-14"}
+{"seg_id": "E-020", "move": "M05", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "跨界包装形态，改变客群边界", "mapped_at": "2026-11-14"}
+{"seg_id": "F-001", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "首发客户身份，可核", "mapped_at": "2026-11-14"}
+{"seg_id": "F-002", "move": "M04", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "与 D-019 的四段式一致", "mapped_at": "2026-11-14"}
+{"seg_id": "F-003", "move": "M09", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "客群界定清晰，可作分段证据", "mapped_at": "2026-11-14"}
+{"seg_id": "F-004", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "部署周期口径的唯一来源", "mapped_at": "2026-11-14"}
+{"seg_id": "F-005", "move": "M04", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "盯市能力的具体动作清单", "mapped_at": "2026-11-14"}
+{"seg_id": "F-006", "move": "M04", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "分析能力，非交易能力", "mapped_at": "2026-11-14"}
+{"seg_id": "F-007", "move": "M11", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "媒体判断，指能力下沉", "mapped_at": "2026-11-14"}
+{"seg_id": "F-008", "move": "M12", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "客户名单是全批语料最硬的背书", "mapped_at": "2026-11-14"}
+{"seg_id": "F-009", "move": "M12", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "客户高管自述，属宣传语", "mapped_at": "2026-11-14"}
+{"seg_id": "F-010", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "地域首次，与 D-014 的 8 家客户形成时间差", "mapped_at": "2026-11-14"}
+{"seg_id": "F-011", "move": "M09", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "客群地域跨三区", "mapped_at": "2026-11-14"}
+{"seg_id": "F-012", "move": "M01", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "与 H 的 2003 年「首批银行采用」不冲突，是两件事", "mapped_at": "2026-11-14"}
+{"seg_id": "F-013", "move": "M12", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "无采用率数字", "mapped_at": "2026-11-14"}
+{"seg_id": "F-014", "move": "M12", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "稿件源头是厂商，文内事实需与 D/E 互校", "mapped_at": "2026-11-14"}
+{"seg_id": "H-001", "move": "M01", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "scope 名的依据", "mapped_at": "2026-11-14"}
+{"seg_id": "H-002", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "与 D 的 8 家瑞士买方客户不是同一口径", "mapped_at": "2026-11-14"}
+{"seg_id": "H-003", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "地域广度", "mapped_at": "2026-11-14"}
+{"seg_id": "H-004", "move": "M02", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "人力规模，与 finiq.md 的 400-463 一致", "mapped_at": "2026-11-14"}
+{"seg_id": "H-005", "move": "M06", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "说明定价既用外部报价也用自有模型", "mapped_at": "2026-11-14"}
+{"seg_id": "H-006", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "发行商接入数，高于 E-015 的 3 家", "mapped_at": "2026-11-14"}
+{"seg_id": "H-007", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "零售线与机构线的接入数差 5 倍", "mapped_at": "2026-11-14"}
+{"seg_id": "H-008", "move": "M05", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "低代码主张，未见独立验证", "mapped_at": "2026-11-14"}
+{"seg_id": "H-009", "move": "M01", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "定位口号，非可检验陈述", "mapped_at": "2026-11-14"}
+{"seg_id": "H-010", "move": "M01", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "与 D-032 的双边定位互相印证", "mapped_at": "2026-11-14"}
+{"seg_id": "I-001", "move": "M08", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "与 H-006 的 21 家、E-015 的 3 家是三个不同口径", "mapped_at": "2026-11-14"}
+{"seg_id": "I-002", "move": "M04", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "全篇唯一运营指标，分母未说明", "mapped_at": "2026-11-14"}
+{"seg_id": "I-003", "move": "M04", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "直连零售的通道条件", "mapped_at": "2026-11-14"}
+{"seg_id": "I-004", "move": "M05", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "wrapper 清单具体", "mapped_at": "2026-11-14"}
+{"seg_id": "I-005", "move": "M04", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "high", "note": "询价动作的输入输出明确", "mapped_at": "2026-11-14"}
+{"seg_id": "I-006", "move": "M04", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "medium", "note": "从报价到条款单的闭环", "mapped_at": "2026-11-14"}
+{"seg_id": "I-007", "move": "M06", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "定价与合规校验同处一层", "mapped_at": "2026-11-14"}
+{"seg_id": "I-008", "move": "M04", "move_version": "v0.1.0", "unit": "U2", "unit_version": "v1.0.0", "confidence": "low", "note": "浏览与筛选即盯市层的入口", "mapped_at": "2026-11-14"}
+{"seg_id": "I-009", "move": "M10", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "约束先于成交", "mapped_at": "2026-11-14"}
+{"seg_id": "I-010", "move": "M04", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "medium", "note": "股票线走 FIX 直连", "mapped_at": "2026-11-14"}
+{"seg_id": "I-011", "move": "M04", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "high", "note": "成交后的状态反馈", "mapped_at": "2026-11-14"}
+{"seg_id": "I-012", "move": "M10", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "low", "note": "三方路由", "mapped_at": "2026-11-14"}
+{"seg_id": "I-013", "move": "M04", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "medium", "note": "事后处理清单较完整", "mapped_at": "2026-11-14"}
+{"seg_id": "I-014", "move": "M04", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "medium", "note": "询价入口有三类协议", "mapped_at": "2026-11-14"}
+{"seg_id": "I-015", "move": "M04", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "medium", "note": "发行后段的自动化链条", "mapped_at": "2026-11-14"}
+{"seg_id": "I-016", "move": "M01", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "低代码内核的正式名称", "mapped_at": "2026-11-14"}
+{"seg_id": "I-017", "move": "M01", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "产品定位的前提陈述", "mapped_at": "2026-11-14"}
+{"seg_id": "I-018", "move": "M04", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "high", "note": "单发行商形态与多发行商形态并存", "mapped_at": "2026-11-14"}
+{"seg_id": "I-019", "move": "M06", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "medium", "note": "反解是定价器的差异点", "mapped_at": "2026-11-14"}
+{"seg_id": "I-020", "move": "M04", "move_version": "v0.1.0", "unit": "U1", "unit_version": "v1.0.0", "confidence": "medium", "note": "说明支持非即时成交", "mapped_at": "2026-11-14"}
+{"seg_id": "I-021", "move": "M04", "move_version": "v0.1.0", "unit": "U2", "unit_version": "v1.0.0", "confidence": "high", "note": "盯市与资讯在定价器内", "mapped_at": "2026-11-14"}
+{"seg_id": "I-022", "move": "M04", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "high", "note": "人工交易也是一等公民", "mapped_at": "2026-11-14"}
+{"seg_id": "I-023", "move": "M04", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "medium", "note": "录入通道清单", "mapped_at": "2026-11-14"}
+{"seg_id": "I-024", "move": "M04", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "high", "note": "生命周期跟踪是被反复强调的强项", "mapped_at": "2026-11-14"}
+{"seg_id": "I-025", "move": "M04", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "medium", "note": "盯市在簿记模块内，而非独立行情页", "mapped_at": "2026-11-14"}
+{"seg_id": "I-026", "move": "M04", "move_version": "v0.1.0", "unit": "U3", "unit_version": "v1.0.0", "confidence": "high", "note": "审计与付款同处一模块", "mapped_at": "2026-11-14"}
+{"seg_id": "I-027", "move": "M01", "move_version": "v0.1.0", "unit": null, "unit_version": null, "confidence": null, "note": "作者自己承认其余模块以产品为中心", "mapped_at": "2026-11-14"}
+{"seg_id": "I-028", "move": "M04", "move_version": "v0.1.0", "unit": "U4", "unit_version": "v1.0.0", "confidence": "high", "note": "这是导航与个人信息层的界面证据", "mapped_at": "2026-11-14"}
+{"seg_id": "I-029", "move": "M02", "move_version": "v0.1.0", "unit": "U4", "unit_version": "v1.0.0", "confidence": "low", "note": "内部度量指标，非对客指标", "mapped_at": "2026-11-14"}
+{"seg_id": "I-030", "move": "M04", "move_version": "v0.1.0", "unit": "U2", "unit_version": "v1.0.0", "confidence": "medium", "note": "资讯与报告形态齐全", "mapped_at": "2026-11-14"}
+{"seg_id": "I-031", "move": "M08", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 06 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-032", "move": "M08", "move_version": "v0.1.0", "confidence": "high", "note": "它不自有流动性，靠 FIX 接多交易商", "mapped_at": "2026-11-16"}
+{"seg_id": "I-033", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 06 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-034", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "原文续 based on business segment and user role", "mapped_at": "2026-11-16"}
+{"seg_id": "I-035", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 06 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-036", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "原文续 are automated", "mapped_at": "2026-11-16"}
+{"seg_id": "I-037", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 07 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-038", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 07 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-039", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 07 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-040", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 08 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-041", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 08 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-042", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 08 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-043", "move": "M01", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 12 页", "mapped_at": "2026-11-16", "secondary": "M04"}
+{"seg_id": "I-044", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 12 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-045", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 12 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-046", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 12 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-047", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "可与既有系统并存，不要求一次替换", "mapped_at": "2026-11-16"}
+{"seg_id": "I-048", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "合规与报送写在功能动机里，不是顺带效果", "mapped_at": "2026-11-16", "secondary": "M10"}
+{"seg_id": "I-049", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 13 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-050", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 13 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-051", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 13 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-052", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 13 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-053", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 14 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-054", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 14 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-055", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "「买的是可核对性」的直接证据", "mapped_at": "2026-11-16"}
+{"seg_id": "I-056", "move": "M09", "move_version": "v0.1.0", "confidence": "high", "note": "全部材料里最明确的客群划分", "mapped_at": "2026-11-16", "secondary": "M04"}
+{"seg_id": "I-057", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 15 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-058", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 15 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-059", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 15 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-060", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 16 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-061", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "原文续 valuations, memory checks, sensitivities", "mapped_at": "2026-11-16"}
+{"seg_id": "I-062", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 17 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-063", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "maker checker 是银行内控语言", "mapped_at": "2026-11-16", "secondary": "M10"}
+{"seg_id": "I-064", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 18 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-065", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 18 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-066", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 19 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-067", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 19 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-068", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 19 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-069", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 19 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-070", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "产品册第 19 页", "mapped_at": "2026-11-16"}
+{"seg_id": "I-071", "move": "M02", "move_version": "v0.1.0", "confidence": "high", "note": "界面读数，见 I 的界面小字转录；文案称 25 家投行供价，与单笔面板 12 位不矛盾", "mapped_at": "2026-11-16", "secondary": "M08"}
+{"seg_id": "I-072", "move": "M01", "move_version": "v0.1.0", "confidence": "high", "note": "界面标题，非正文文案", "mapped_at": "2026-11-16"}
+{"seg_id": "I-073", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "合规在界面上是一个队列状态机，不是能力声明", "mapped_at": "2026-11-16"}
+{"seg_id": "I-074", "move": "M04", "move_version": "v0.1.0", "confidence": "high", "note": "界面小字 13", "mapped_at": "2026-11-16"}
+{"seg_id": "I-075", "move": "M02", "move_version": "v0.1.0", "confidence": "high", "note": "界面字段与「生命周期与派息」文案对得上", "mapped_at": "2026-11-16", "secondary": "M04"}
+{"seg_id": "I-076", "move": "M02", "move_version": "v0.1.0", "confidence": "high", "note": "界面小字 16", "mapped_at": "2026-11-16"}
+{"seg_id": "I-077", "move": "M12", "move_version": "v0.1.0", "confidence": "high", "note": "证据等级信息：同一批产品册截图跨版本", "mapped_at": "2026-11-16"}
+{"seg_id": "I-078", "move": "M12", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-079", "move": "M12", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-080", "move": "M12", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-081", "move": "M07", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-082", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-083", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-084", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "票面校验字段=执行前约束落位", "mapped_at": "2026-11-16"}
+{"seg_id": "I-085", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-086", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-087", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-088", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-089", "move": "M10", "move_version": "v0.1.0", "confidence": "high", "note": "合规旗标属约束", "mapped_at": "2026-11-16"}
+{"seg_id": "I-090", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-091", "move": "M09", "move_version": "v0.1.0", "confidence": "high", "note": "客户事件属客户侧视图", "mapped_at": "2026-11-16"}
+{"seg_id": "I-092", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-093", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-094", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-095", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-096", "move": "M05", "move_version": "v0.1.0", "confidence": "medium", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-097", "move": "M05", "move_version": "v0.1.0", "confidence": "medium", "note": "界面证据→机制/证据动作", "mapped_at": "2026-11-16"}
+{"seg_id": "I-098", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/客户视图", "mapped_at": "2026-11-16"}
+{"seg_id": "I-099", "move": "M09", "move_version": "v0.1.0", "confidence": "high", "note": "门户可配置=客户侧视图", "mapped_at": "2026-11-16"}
+{"seg_id": "I-100", "move": "M09", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/客户视图", "mapped_at": "2026-11-16"}
+{"seg_id": "I-101", "move": "M09", "move_version": "v0.1.0", "confidence": "high", "note": "账户层级=客户侧对象结构", "mapped_at": "2026-11-16"}
+{"seg_id": "I-102", "move": "M09", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→机制/客户视图", "mapped_at": "2026-11-16"}
+{"seg_id": "I-103", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "组合页即调仓台", "mapped_at": "2026-11-16"}
+{"seg_id": "I-104", "move": "M12", "move_version": "v0.1.0", "confidence": "high", "note": "证据完整性更正", "mapped_at": "2026-11-16"}
+{"seg_id": "I-105", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→下单/执行机制", "mapped_at": "2026-11-16"}
+{"seg_id": "I-106", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→下单/执行机制", "mapped_at": "2026-11-16"}
+{"seg_id": "I-107", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→下单/执行机制", "mapped_at": "2026-11-16"}
+{"seg_id": "I-108", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→下单/执行机制", "mapped_at": "2026-11-16"}
+{"seg_id": "I-109", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→下单/执行机制", "mapped_at": "2026-11-16"}
+{"seg_id": "I-110", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→下单/执行机制", "mapped_at": "2026-11-16"}
+{"seg_id": "I-111", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→下单/执行机制", "mapped_at": "2026-11-16"}
+{"seg_id": "I-112", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→下单/执行机制", "mapped_at": "2026-11-16"}
+{"seg_id": "I-113", "move": "M12", "move_version": "v0.1.0", "confidence": "high", "note": "换图后的更正与 eFX 执行形态", "mapped_at": "2026-11-16"}
+{"seg_id": "I-114", "move": "M12", "move_version": "v0.1.0", "confidence": "high", "note": "换图后的更正与 eFX 执行形态", "mapped_at": "2026-11-16"}
+{"seg_id": "I-115", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→执行形态", "mapped_at": "2026-11-16"}
+{"seg_id": "I-116", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→执行形态", "mapped_at": "2026-11-16"}
+{"seg_id": "I-117", "move": "M05", "move_version": "v0.1.0", "confidence": "high", "note": "界面证据→执行形态", "mapped_at": "2026-11-16"}

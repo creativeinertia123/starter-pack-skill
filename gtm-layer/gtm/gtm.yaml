@@ -1,0 +1,122 @@
+# GTM 单元集 —— 第三轴的"当前版本"
+# 只由人（或 L3 授权）修改；scripts/project.py 只读不写。
+# 字段定义与变更判据见 references/gtm-unit-signature.md
+
+version: v0.1.0
+status: unvalidated
+
+seed:
+  upstream: pm-go-to-market
+  upstream_version: "2.3.0"
+  upstream_author: Pawel Huryn (Product Compass)
+  upstream_license: MIT
+  upstream_path: C:/work/pm-skills-src/pm-go-to-market
+  imported: 2026-11-14
+  method: distill  # 蒸馏，不 vendor。上游 SKILL.md 未复制进本目录
+  note: >
+    6 个上游 framework 一一蒸馏为 6 个 G 单元，上游的文件结构、Prose、Further Reading 均未复制。
+    上游 gtm-strategy 的五步中，Step 2（channels）并入 G03，Step 5（launch plan）不是单元而是交付物结构，已丢弃并记入
+    references/source-ledger.md。本版没有任何跨产品验证，独立来源数 1。
+
+policy:
+  # 计数单位一律是独立来源（按 group 去重），见 references/gtm-unit-signature.md 第三节
+  min_independent_sources: 3
+  # 投影强度低于此值的行不计入覆盖率分子
+  min_projection_strength: strong
+  # merge：四字段签名重叠阈值
+  merge_signature_overlap: 0.75
+  # merge：两单元被投影到的段集合重叠阈值
+  merge_segment_overlap: 0.60
+  # split：同一单元内不同 facet 之间证据重叠上限
+  split_facet_overlap: 0.50
+  # demote：覆盖率上限（按 facet 计，任一 facet 有证据即不算零覆盖）
+  demote_coverage: 0.10
+
+units:
+  - id: G01
+    name: 客户剖面
+    question: 谁是最该买的人，凭什么是他？
+    input_object: 客户研究、行为数据或既有客户名单
+    output_object: 带分层与排除条件的客户画像
+    downstream: [G02, G06]
+    source_framework: ideal-customer-profile
+    facets:
+      - {id: profile, name: 是谁, hint: 机构规模、行业、地域、职务}
+      - {id: behavior, name: 怎么决策, hint: 发现路径、评估周期、采纳速度、门槛}
+      - {id: jtbd, name: 要完成什么, hint: 功能性/情感性/社会性任务}
+      - {id: need, name: 痛在哪、有多少预算, hint: 痛点、变通办法、预算、阻碍}
+    status: draft
+
+  - id: G02
+    name: 滩头市场
+    question: 先打哪一小块市场，凭什么认为打得下来？
+    input_object: 候选细分列表 + 客户剖面
+    output_object: 单一滩头市场与其四判据打分
+    downstream: [G03, G06]
+    source_framework: beachhead-segment
+    facets:
+      - {id: pain, name: 灼痛, hint: 现状是否造成可量化的日常损失}
+      - {id: wtp, name: 付费意愿, hint: 该问题是否已有预算与价格锚}
+      - {id: winnable, name: 可赢份额, hint: 竞争密度、体量、增长、准入壁垒}
+      - {id: referral, name: 推荐潜力, hint: 是否有同业社区与口碑扩散}
+    status: draft
+
+  - id: G03
+    name: 渠道动作
+    question: 靠哪条路把人弄进来，先做哪几条？
+    input_object: 客户剖面 + 滩头选择
+    output_object: 2–4 条渠道动作的组合与优先序
+    downstream: [G04]
+    source_framework: gtm-motions
+    facets:
+      - {id: inbound, name: 内容入站, hint: 内容、SEO、思想领导力}
+      - {id: outbound, name: 主动触达, hint: 冷启动外呼、名单、直销}
+      - {id: paid, name: 付费投放, hint: 搜索/展示/社交广告与再营销}
+      - {id: community, name: 社区, hint: 论坛、用户组、大使计划}
+      - {id: partner, name: 合作方, hint: 集成、联合营销、渠道商、经销商}
+      - {id: abm, name: 目标客户营销, hint: 把单一大客户当市场来做}
+      - {id: plg, name: 产品自驱, hint: 自助、试用、减少人工环节}
+    status: draft
+
+  - id: G04
+    name: 增长回路
+    question: 用户进来之后靠什么自己长大？
+    input_object: 渠道动作产生的首批用户
+    output_object: 回路类型与回路系数（每轮带来多少新用户）
+    downstream: []
+    source_framework: growth-loops
+    facets:
+      - {id: viral, name: 传播回路, hint: 站内产出被分享到站外带回新用户}
+      - {id: usage, name: 使用回路, hint: 使用即产出可被他人消费的内容}
+      - {id: collaboration, name: 协作回路, hint: 拉同事进来共同完成}
+      - {id: ugc, name: 内容自生回路, hint: 看别人的产出→自己产出→别人看}
+      - {id: referral, name: 推荐回路, hint: 有激励的转介绍}
+    status: provisional
+
+  - id: G05
+    name: 对位材料
+    question: 面对某个具体对手，销售/客户凭什么选我们？
+    input_object: 竞品事实与自身能力清单
+    output_object: 逐对手的对位表（赢在哪、输在哪、异议怎么答）
+    downstream: [G06]
+    source_framework: competitive-battlecard
+    facets:
+      - {id: profile, name: 对手画像, hint: 成立、总部、融资、定位一句话}
+      - {id: compare, name: 能力对比, hint: 逐能力逐方的差异与胜负}
+      - {id: win, name: 我们赢的地方, hint: 有证据点支撑的优势}
+      - {id: lose, name: 对手赢的地方, hint: 对手强项与我方缓解手段}
+      - {id: objection, name: 异议应对, hint: 客户会说对手更好/更便宜，怎么答}
+      - {id: landmine, name: 埋雷问题, hint: 引导客户自查对手短板的问题}
+    status: draft
+
+  - id: G06
+    name: 消息与度量
+    question: 对外说什么话，用什么数字证明它成立？
+    input_object: 客户剖面 + 对位材料
+    output_object: 价值主张与其可测量的验证指标
+    downstream: []
+    source_framework: gtm-strategy
+    facets:
+      - {id: message, name: 价值主张, hint: 一句话说清为谁解决什么、凭什么}
+      - {id: metric, name: 验证指标, hint: 能证伪该价值主张的量化口径}
+    status: draft

@@ -1,0 +1,105 @@
+# competitor-analysis 轴 —— 逐对手的强弱与差异化机会（研究用，不是销售用）
+# 只由人改；scripts/axis_engine.py 只读不写。
+# 判据见 references/competitor-unit-signature.md
+
+axis: competitor-analysis
+version: v0.1.0
+status: unvalidated
+
+seed:
+  upstream: pm-market-research
+  upstream_skill: competitor-analysis
+  upstream_version: "2.3.0"
+  upstream_author: Pawel Huryn (Product Compass)
+  upstream_license: MIT
+  upstream_path: C:/work/pm-skills-src/pm-market-research
+  imported: 2026-11-14
+  method: distill
+  note: >
+    上游输出结构有 3 个横截面块（市场概览 / 竞品集摘要 / 定位建议）+ 每家 5 个块。
+    蒸馏后按「对象」重组为 5 个单元：横截面块归 K1/K2，逐家块归 K3/K4，定位建议归 K5。
+    与 gtm-layer 的 G05（对位材料）边界：G05 是给销售的赢/输/异议/埋雷，本轴是给产品的强弱与机会。
+    前者回答「客户说对手更便宜怎么答」，后者回答「我们该占哪块空白」。两者不可合并。
+
+paths:
+  segments: ../detail-research/memory/segments.jsonl
+  mappings: ../detail-research/memory/mapping.jsonl
+  ledger: memory/ledger.jsonl
+
+record:
+  unit: unit
+  version: axis_version
+
+policy:
+  min_independent_sources: 3
+  min_projection_strength: strong
+  merge_signature_overlap: 0.75
+  merge_segment_overlap: 0.60
+  split_facet_overlap: 0.50
+  demote_coverage: 0.10
+
+units:
+  - id: K1
+    name: 市场界定
+    question: 在哪个市场里比，谁算直接对手、谁只算邻接替代？
+    input_object: 自身产品与所处行业
+    output_object: 可服务客群与直接/邻接对手的边界
+    downstream: [K2]
+    source_framework: competitor-analysis
+    facets:
+      - {id: scope, name: 市场范围, hint: 行业、客群、替代品边界}
+      - {id: success_factor, name: 关键成功要素, hint: 这个市场靠什么赢}
+      - {id: intensity, name: 竞争强度, hint: 玩家密度与固化的程度}
+    status: draft
+
+  - id: K2
+    name: 竞品名册
+    question: 直接对手是哪几家，各自什么身位？
+    input_object: 市场边界
+    output_object: 对手名册与 leader/challenger/niche 分位
+    downstream: [K3, K4, K5]
+    source_framework: competitor-analysis
+    facets:
+      - {id: roster, name: 名册, hint: 点名与一句话定位}
+      - {id: position, name: 身位, hint: 领导者/挑战者/利基}
+      - {id: share, name: 份额, hint: 市占率或客户数}
+    status: draft
+
+  - id: K3
+    name: 竞品强弱
+    question: 每家的强项弱项分别是什么，有证据吗？
+    input_object: 竞品名册
+    output_object: 逐家 strengths/weaknesses 与支撑证据
+    downstream: [K5]
+    source_framework: competitor-analysis
+    facets:
+      - {id: strength, name: 强项, hint: 能力、护城河、客户留存}
+      - {id: weakness, name: 弱项, hint: 缺功能、已知痛点、定位空档}
+      - {id: evidence, name: 证据, hint: 实测、评价、第三方数据}
+    status: draft
+
+  - id: K4
+    name: 竞品商业模式
+    question: 每家怎么收费、走什么渠道、什么阶段？
+    input_object: 竞品名册
+    output_object: 逐家定价结构、销售动作与成长阶段
+    downstream: [K5]
+    source_framework: competitor-analysis
+    facets:
+      - {id: pricing, name: 定价结构, hint: 按席位/用量/固定费率}
+      - {id: channel, name: 渠道与销售动作, hint: 直销/中介/合作}
+      - {id: stage, name: 成长阶段, hint: 收入规模与增速}
+    status: draft
+
+  - id: K5
+    name: 差异化机会
+    question: 哪些需求没人满足，我们该占哪块、不该打哪块？
+    input_object: 强弱清单 + 商业模式
+    output_object: 可占空白与正面战场回避结论
+    downstream: []
+    source_framework: competitor-analysis
+    facets:
+      - {id: unmet_need, name: 未满足需求, hint: 全竞品集都没解决的}
+      - {id: white_space, name: 空白位, hint: 功能/定价/渠道上的空档}
+      - {id: avoid, name: 回避项, hint: 别正面打的战场及理由}
+    status: draft

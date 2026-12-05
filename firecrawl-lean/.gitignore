@@ -1,0 +1,17 @@
+# Firecrawl output
+.firecrawl/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Local config
+*.local.md
+*.webloc
+
+# Local archive
+_archive/
+
+# OPF local companions (shared content is committed; personal notes stay local)
+*.local.*
+.octopus.local/
