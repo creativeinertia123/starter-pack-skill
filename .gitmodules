@@ -1,0 +1,6 @@
+[submodule "mermaid-humaniser"]
+	path = mermaid-humaniser
+	url = https://github.com/creativeinertia123/mermaid-humaniser.git
+[submodule "skill-risk-model"]
+	path = skill-risk-model
+	url = https://github.com/quantskills/skill-risk-model.git
